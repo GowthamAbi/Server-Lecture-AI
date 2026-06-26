@@ -36,7 +36,11 @@ const app = express();
 
 app.use(
   cors({
-    origin: "https://smartlecture.netlify.app/",
+    origin: [
+        "http://localhost:5173",
+        "http://localhost:5174",
+        "https://smartlecture.netlify.app"
+    ],
     credentials: true,
   })
 );
