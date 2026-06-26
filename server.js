@@ -39,7 +39,7 @@ app.use(
     origin: [
         "http://localhost:5173",
         "http://localhost:5174",
-        "https://smartlecture.netlify.app"
+        "https://smartlecture.netlify.app/api"
     ],
     credentials: true,
   })
